@@ -1,0 +1,13 @@
+# Sequencing data is not distributed with this repository; see README.
+data/raw/*
+!data/raw/.gitkeep
+
+# Everything under results/ is regenerated from data/raw + scripts.
+results/
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# samtools index, regenerated on demand
+*.fai

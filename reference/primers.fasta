@@ -1,0 +1,4 @@
+>primer_5p role=forward
+CGCGACACTTAACCGACATT
+>primer_3p role=reverse_transcription discriminator_pos=13 keep=T
+AAGAATCGCCCAWCTCAGGA

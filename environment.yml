@@ -1,0 +1,18 @@
+name: xna-fidelity
+channels:
+  - conda-forge
+  - bioconda
+# Only the tools that can change the reported numbers are pinned. The plotting
+# and tabulation stack is left loose so the environment still solves years from
+# now; those packages affect rendering, not results.
+dependencies:
+  - python=3.12
+  - vsearch=2.31.0        # pinned: affects the reads that reach the analysis
+  - samtools=1.24         # pinned: affects the counts
+  - numpy
+  - matplotlib
+  - openpyxl              # optional: tables.xlsx is skipped without it
+  - poppler              # pdfunite, to concatenate the figures
+  - pip
+  - pip:
+      - parasail==1.3.4   # pinned: affects the alignment, and so the counts
